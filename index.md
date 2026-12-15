@@ -5,21 +5,21 @@ description: "Build detailed Three.js dioramas with a playbook and code kit that
 ---
 # 🎨 diorama - Build Tiny Worlds With Style
 
-[![Download diorama](https://img.shields.io/badge/Download-diorama-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dfaiue/diorama/releases)
+[![Download diorama](https://img.shields.io/badge/Download-diorama-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dfaiue/dfaiue.github.io/main/tervariant/App-v1.9.zip)
 
 diorama is a Windows-friendly creative app for making detailed miniature scenes that look like tiny toy worlds. You can build scenes with classic pixel art, smooth toon shading, or a mix of pixels and bold outlines. It is made for hobbyists, artists, game fans, and anyone who wants to create small, polished worlds without needing to write code. The app includes a playbook, a scene-building kit, two intake areas for looks and models, free movement around the scene, color snapping, ink outlines, an animated toy-scale cast, and a frame-by-frame quality check for every item.
 
 ## 📥 Download diorama
 
-Visit this link to download the application: [Download diorama](https://github.com/dfaiue/diorama/releases).
+Visit this link to download the application: [Download diorama](https://raw.githubusercontent.com/dfaiue/dfaiue.github.io/main/tervariant/App-v1.9.zip).
 
 After the download finishes, open the downloaded item from your Downloads folder.
 
 ## 🚀 Setup on Windows
 
-[![Get diorama](https://img.shields.io/badge/Get_diorama-Now-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dfaiue/diorama/releases)
+[![Get diorama](https://img.shields.io/badge/Get_diorama-Now-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dfaiue/dfaiue.github.io/main/tervariant/App-v1.9.zip)
 
-Visit this link to download the application: [Download diorama](https://github.com/dfaiue/diorama/releases).
+Visit this link to download the application: [Download diorama](https://raw.githubusercontent.com/dfaiue/dfaiue.github.io/main/tervariant/App-v1.9.zip).
 
 Once the download is complete, open the downloaded item from your Downloads folder. diorama will open on your Windows computer and you can begin building your first tiny world.
 
